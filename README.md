@@ -9,5 +9,7 @@
 1. Load coding agent session messages and tool calls, preparing them as discrete transcripts
 2. Prepare prompts for LLM judges to assess transcripts for specified security issue categories based on provided rubrics
 3. Call OpenAI to judge transcripts for security issues based on rubric-based prompts 
-4. Store LLM-judge verdicts on transcripts
+4. Store LLM-judge verdicts on transcripts 
 5. Generate human-inspectable tables of transcript verdicts and verdict summary files
+
+[Project repo here](https://github.com/burnssa/transcript-monitor)
