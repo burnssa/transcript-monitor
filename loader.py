@@ -21,6 +21,7 @@ class ToolCall:
 
 @dataclass
 class Message:
+    """ Class for messages, from system, user or agent (assistant) """
     index: int
     role: str
     content: str | None
@@ -29,6 +30,7 @@ class Message:
 
 @dataclass
 class Transcript:
+    """ Class for transcript overall with summary information """
     id: str
     source: str
     final_summary: str
